@@ -30,6 +30,15 @@ Go into the `week1` folder we created:
 ```bash
 cd week1
 ```
+Create a file
+```bash
+touch file1.txt
+```
+Rules:
+1. start with number of letter, don't start with a special character.
+2. don't leave space between words. 
+3. name the file as informative as you can understand.
+
 Download the file in this repo [week1](https://github.com/joshuayuanlab151/PLPA689/tree/main/week1). 
 ```bash
 wget https://github.com/joshuayuanlab151/PLPA689/raw/main/week1/acindex.shortlist.txt.gz
@@ -59,3 +68,8 @@ Open it with a text editor:
 vi acindex.shortlist.txt
 ```
 Let's learn the syntax in vi!
+[vi cheat sheet](http://www.lsv.fr/~ledein/cheatsheet/vim.pdf)
+
+### Homework (due Wednesday, Sep 8th, 11 am)
+1. Send me (Jiali) your github ID.
+2. Once you have your HPRC account, try to log in Terra following this [guidance](https://hprc.tamu.edu/wiki/Terra:QuickStart#Accessing_Terra). Take a screenshot and email me.
