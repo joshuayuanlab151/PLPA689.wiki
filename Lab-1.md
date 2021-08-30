@@ -22,13 +22,12 @@ Direct to your own intended working folder for this class:
 ```bash
 cd <your own folder>
 ```
-
 Create a `week1` folder
 ```bash
 mkdir week1
 ```
-
 Go into the `week1` folder we created:
 ```bash
 cd week1
 ```
+Download the file in this repo [week1](https://github.com/joshuayuanlab151/PLPA689/week1)
