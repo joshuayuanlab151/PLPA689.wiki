@@ -30,4 +30,32 @@ Go into the `week1` folder we created:
 ```bash
 cd week1
 ```
-Download the file in this repo [week1](https://github.com/joshuayuanlab151/PLPA689/week1)
+Download the file in this repo [week1](https://github.com/joshuayuanlab151/PLPA689/tree/main/week1). 
+```bash
+wget https://github.com/joshuayuanlab151/PLPA689/raw/main/week1/acindex.shortlist.txt.gz
+```
+A lot of times, the downloaded file is compressed, we first need to decompress it:
+```bash
+gunzip acindex.shortlist.txt.gz
+```
+Now, let's look at what is in the week1 folder:
+```bash
+ls
+```
+Let's look at the file:
+```bash
+head acindex.shortlist.txt
+tail acindex.shortlist.txt
+less acindex.shortlist.txt
+more acindex.shortlist.txt
+```
+Copy the file:
+```bash
+cp acindex.shortlist.txt acindex.shortlist.copy.txt
+```
+
+Open it with a text editor:
+```bash
+vi acindex.shortlist.txt
+```
+Let's learn the syntax in vi!
