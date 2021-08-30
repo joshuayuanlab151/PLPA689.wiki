@@ -1,8 +1,8 @@
 Welcome to the PLPA689 wiki!
 
 Hours: Wednesdays, 12:30 - 3:30 pm
-Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu
-Office hour:
+Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu.       
+Office hour:          
 Dr. Yuan -          
 Dr. Dai -           
 Dr. Yu - Tuesday 3 - 5 pm
