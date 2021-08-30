@@ -9,3 +9,26 @@
 * [Rstudio](https://www.rstudio.com/products/rstudio/download/) - choose the free desktop version
 
 A slack channel for questions??
+
+## Learn about your file system from the command line
+Open your terminal/MobaXterm, and open your finder/file explorer.      
+In your terminal, type:
+```bash
+pwd
+```
+And hit enter, see what shows up. 
+
+Direct to your own intended working folder for this class:
+```bash
+cd <your own folder>
+```
+
+Create a `week1` folder
+```bash
+mkdir week1
+```
+
+Go into the `week1` folder we created:
+```bash
+cd week1
+```
