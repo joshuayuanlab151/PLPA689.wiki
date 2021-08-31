@@ -6,7 +6,7 @@ Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu.
 Office hour:          
 Dr. Yuan -          
 Dr. Dai -           
-Dr. Yu - Tuesdays 3 - 5 pm
+Dr. Yu - Tuesdays 3 - 4 pm
 
 ### Schedule
 | Date | Slides | Wiki|
