@@ -62,7 +62,14 @@ Copy the file:
 ```bash
 cp acindex.shortlist.txt acindex.shortlist.copy.txt
 ```
-
+Rename file:
+```bash
+mv acindex.shortlist.copy.txt acindex.shortlist.new.txt
+```
+Also, `mv` command can move the file to another place:
+```bash
+mv acindex.shortlist.new.txt ..
+```
 Open it with a text editor:
 ```bash
 vi acindex.shortlist.txt
