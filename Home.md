@@ -6,7 +6,7 @@ Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu.
 Office hour:          
 Dr. Yuan -          
 Dr. Dai -           
-Dr. Yu - Tuesday 3 - 5 pm
+Dr. Yu - Tuesdays 3 - 5 pm
 
 ## September 2021
 [[Lab 1]]
