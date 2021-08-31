@@ -9,7 +9,7 @@ Dr. Dai -
 Dr. Yu - Tuesdays 3 - 5 pm
 
 ### Schedule
-| Date | Slides | Notes|
+| Date | Slides | Wiki|
 |----------|-----------|--------------|
 |Sep 1, 2021 | [Week1, introduction and get ready with HPRC](https://docs.google.com/presentation/d/1Vrrx0cyog2FBg3C-c1I49TTi3cDv1wSP2jp1hGatbnQ/edit?usp=sharing)| [[Lab 1]]|
 |Sep 8, 2021 | [Week2]| [[Lab 2]] |
