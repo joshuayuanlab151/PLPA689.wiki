@@ -77,6 +77,6 @@ vi acindex.shortlist.txt
 Let's learn the syntax in vi!
 [vi cheat sheet](http://www.lsv.fr/~ledein/cheatsheet/vim.pdf)
 
-## Homework (due Wednesday, Sep 8th, 11 am)
+## Homework (due Tuesday, Sep 7th, 11 pm)
 1. Send me (Jiali) your github ID.
 2. Open your Rstudio, take a screenshot and email me. - I just need to make sure your R can work well.
