@@ -1,6 +1,6 @@
 Welcome to the PLPA689 wiki!
 
-Classroom: PLPM 207
+Classroom: PLPM 206
 Time: Wednesdays, 12:30 - 3:30 pm          
 Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu.       
 Office hour:          
