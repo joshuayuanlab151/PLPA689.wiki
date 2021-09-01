@@ -79,4 +79,4 @@ Let's learn the syntax in vi!
 
 ## Homework (due Wednesday, Sep 8th, 11 am)
 1. Send me (Jiali) your github ID.
-2. Once you have your HPRC account, try to log in Terra following this [guidance](https://hprc.tamu.edu/wiki/Terra:QuickStart#Accessing_Terra). Take a screenshot and email me.
+2. Open your Rstudio, take a screenshot and email me. - I just need to make sure your R can work well.
