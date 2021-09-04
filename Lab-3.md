@@ -1,4 +1,7 @@
 ## Using HPRC
+
+[Terra HPRC primer](https://hprc.tamu.edu/files/training/2021/Fall/TerraPrimer_HPRC_clusters_2021_fall.pdf)
+
 Log in to Terra - Instruction: https://hprc.tamu.edu/wiki/Terra:QuickStart#Accessing_Terra
 
 Once you've logged in, you should see something like this:
