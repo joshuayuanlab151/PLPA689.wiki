@@ -33,12 +33,16 @@ Some must-know notes:
 1. Don't store data in the home directory
 2. Don't run jobs in the login node
 3. Don't install software if it is already available on module
+4. Don’t use more then 8 cores on login nodes
+5. Don’t use sudo command
+6. Don't share your home directory and scratch directory to anyone
 ```
 * Dos
 ```txt
 1. Only do file management in login node 
 2. Store data in the /scratch location
 3. Connect to VPN if login off-campus
+4. Ask HPRC help desk if anything needed, they usually response within an hour.
 ```
 
 Software installed on Terra: https://hprc.tamu.edu/software/terra/
