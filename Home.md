@@ -14,3 +14,4 @@ Dr. Yu - Tuesdays 3 - 4 pm
 |Sep 1, 2021 | [Week1, introduction and get ready with HPRC](https://docs.google.com/presentation/d/1Vrrx0cyog2FBg3C-c1I49TTi3cDv1wSP2jp1hGatbnQ/edit?usp=sharing)| [[Lab 1]]|
 |Sep 8, 2021 | Introduction to R and Rstudio | [[Lab 2]] |
 |Sep 15, 2021 | Introduction to HPRC and run jobs |[[Lab 3]] |
+|week4| Bioconductor and ggtree | [[Lab4]]
