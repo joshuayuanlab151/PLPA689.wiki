@@ -1,5 +1,8 @@
 Welcome to the PLPA689 wiki!
 
+### Syllabus
+[Please find the syllabus here](https://drive.google.com/file/d/1VHs048irkS8LMd0QNNTiguscTzvf4XEF/view?usp=sharing)
+
 Classroom: PLPM 206
 Time: Wednesdays, 12:30 - 3:30 pm          
 Instructors: Dr. Joshua Yuan, Dr. Susie Dai, Dr. Jiali Yu.       
