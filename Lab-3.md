@@ -91,11 +91,28 @@ grep -c '>' proteins.fasta
 We will BLAST these two proteins against Uniprot database. 
 ```bash
 module load BLAST+
-blastp -query ecoli.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta -out ./blast.results.txt -evalue 1e-10
+blastp -query proteins.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta -out ./blast.results.txt -evalue 1e-10
 ```
 `/scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta` is the database HPRC staff made for everyone to use. More databases can be find in the `/scratch/data/bio/`.
 
 Tell me what are these two proteins are!
 
+The default output format is a pairwise alignment file, which is great but will be too long to read if we BLAST over 10,000 proteins at once. A more common output format I used is a table format:
+```bash
+blastp -query proteins.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta -out ./blast.results.tsv -evalue 1e-10 -outfmt 6
+```
+[An explanation on what column is what](https://www.metagenomics.wiki/tools/blast/blastn-output-format-6)
 
-### No assignments for the week!
+## BLAST sequence against your own database
+Sometimes we dont't want to BLAST our gene or protein of interest to uniprot, or those available on the HPRC. We can always create our own BLAST database. For example, I only want to BLAST the protein against Arabidopsis genome, we can download the Arabidopsis proteins from [TAIR](https://www.arabidopsis.org/) and make it as a BLAST database
+```bash
+wget https://www.arabidopsis.org/download_files/Sequences/TAIR10_blastsets/TAIR10_pep_20101214_updated
+
+makeblastdb -in TAIR10_pep_20101214_updated -dbtype prot
+
+blastp -query proteins.fasta -db TAIR10_pep_20101214_updated -out ./blast.results.tsv -evalue 1e-1 -outfmt 6
+```
+
+More BLAST command line options can be found: https://www.ncbi.nlm.nih.gov/books/NBK279684/
+
+### No assignments for this week!
