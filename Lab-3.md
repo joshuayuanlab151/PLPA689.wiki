@@ -70,9 +70,32 @@ The module name has to match exactly, otherwise there is an error.
 Now, try `module list` again, it will print out the software we just loaded. 
 
 ## Run BLAST through command line
+First, go to your scratch directory and create a `week3` folder:
+```bash
+cd $SCRATCH
+mkdir week3
+cd week3
+pwd
+```
 Let's download the proteins we want to blast, they are in a fasta file:
 ```bash
-wget 
+wget https://raw.githubusercontent.com/joshuayuanlab151/PLPA689/main/week3/proteins.fasta
 ```
+We can check what the file looks like to make sure we download the correct file:
+```bash
+head proteins.fasta
+# when you have many proteins in a file, a more common way, is to check if the file has the correct number of sequences in it
+grep -c '>' proteins.fasta
+```
+
+We will BLAST these two proteins against Uniprot database. 
+```bash
+module load BLAST+
+blastp -query ecoli.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta -out ./blast.results.txt -evalue 1e-10
+```
+`/scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta` is the database HPRC staff made for everyone to use. More databases can be find in the `/scratch/data/bio/`.
+
+Tell me what are these two proteins are!
+
 
 ### No assignments for the week!
