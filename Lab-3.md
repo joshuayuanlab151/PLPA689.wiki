@@ -15,17 +15,15 @@ Type 'showquota' to view these quotas again.
 ```
 That means you are successfully in the system!
 
-Let's learn about the file system:
+Let's review some linux commands and learn about the HPRC file system:
 ```bash
 pwd
 ls
 cd $SCRATCH
+ls
 cd ~
 pwd
 ```
-[The HPC structure](https://docs.hpc.cofc.edu/)
-- login node
-- working computer node
 
 Some must-know notes:
 * Don'ts
@@ -51,4 +49,30 @@ How to find an installed software?
 ```bash
 module spider <name of wanted software>
 ```
+For example, we want to see if BLAST is there:
+```bash
+module spider blast
+```
+You will see several BLAST software printed on the screen, `BLAST+` should be the one we need to use.
+
+Try:
+```bash
+module list
+```
+This command shows you the loaded software, we haven't load any so it should print out empty.
+
+To load a software:
+```bash
+module load BLAST+
+```
+The module name has to match exactly, otherwise there is an error. 
+
+Now, try `module list` again, it will print out the software we just loaded. 
+
+## Run BLAST through command line
+Let's download the proteins we want to blast, they are in a fasta file:
+```bash
+wget 
+```
+
 ### No assignments for the week!
