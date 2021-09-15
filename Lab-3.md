@@ -109,19 +109,42 @@ blastp -query proteins.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot
 ```
 [An explanation on what column is what](https://www.metagenomics.wiki/tools/blast/blastn-output-format-6)
 
-## BLAST sequence against your own database
-Sometimes we dont't want to BLAST our gene or protein of interest to uniprot, or those available on the HPRC. We can always create our own BLAST database. For example, I only want to BLAST the protein against Arabidopsis genome, we can download the Arabidopsis proteins from [TAIR](https://www.arabidopsis.org/) and make it as a BLAST database
-```bash
-wget https://www.arabidopsis.org/download_files/Sequences/TAIR10_blastsets/TAIR10_pep_20101214_updated
-
-makeblastdb -in TAIR10_pep_20101214_updated -dbtype prot
-
-blastp -query proteins.fasta -db TAIR10_pep_20101214_updated -out ./blast.results.tsv -evalue 1e-1 -outfmt 6
-```
-
 More BLAST command-line options can be found: https://www.ncbi.nlm.nih.gov/books/NBK279684/
 
+## Run InterProScan
+This program takes a higher memory to run, so we need to request more memory for the interactive session
+```bash
+srun --nodes=1 --ntasks-per-node=1 --mem=8G --time=01:00:00 --pty bash -i
+```
+Let's check what versions of interproscan we have on HPRC
+```bash
+module spider interproscan
+```
+The screen should print out:
+```txt
+  InterProScan:
+----------------------------------------------------------------------------------------------------------
+    Description:
+      InterProScan is a sequence analysis application (nucleotide and protein sequences) that combines
+      different protein signature recognition methods into one resource.
+
+     Versions:
+        InterProScan/5.28-67.0-intel-2018a
+        InterProScan/5.29-68.0-intel-2018b-Python-2.7.15
+        InterProScan/5.45-80.0-foss-2018b-Python-3.6.6
+        InterProScan/5.50-84.0-foss-2018b-Python-3.6.6
+```
+I tested out all these four versions, and only the second one worked for me. So we will use that one:
+```bash
+module load InterProScan/5.29-68.0-intel-2018b-Python-2.7.15
+```
+Now it is ready to run. We will continue use the same fasta file to run interproscan:
+```bash
+interproscan.sh -i proteins.fasta -f tsv
+```
+An output will be written in file `proteins.fasta.tsv`.
+
 ### Assignments (Due Sep 21, 11 pm)
-1. I will send each of you a fasta file with ~50 to ~150 protein sequences, please help me BLAST them against Uniprot database and Arabidopsis genome. Email me back you 'tsv' result tables. 
+1. I will send each of you a fasta file with ~50 to ~150 protein sequences, please help me BLAST them against Uniprot database. Email me back you 'tsv' result tables. 
 2. Get your favorite protein sequence, BLAST it against the database of your choice. Convert your blast result to fasta, and make a copy to our shared folder in HPRC (which I will create soon).
 * Tip: a small online tool from NIH can be helpful to convert BLAST results: https://abs.cit.nih.gov/blast/
