@@ -145,6 +145,7 @@ interproscan.sh -i proteins.fasta -f tsv
 An output will be written in file `proteins.fasta.tsv`.
 
 ### Assignments (Due Sep 21, 11 pm)
-1. I will send each of you a fasta file with ~50 to ~150 protein sequences, please help me BLAST them against Uniprot database. Email me back you 'tsv' result tables. 
+1. I will send each of you a fasta file with ~25 to ~150 protein sequences, please help me BLAST them against Uniprot database. Email me back you 'tsv' result tables. Please get your assigned files from here: https://github.com/joshuayuanlab151/PLPA689/blob/main/Redox_peroxidase
+
 2. Get your favorite protein sequence, BLAST it against the database of your choice. Convert your blast result to fasta, and make a copy to our shared folder in HPRC (which I will create soon).
 * Tip: a small online tool from NIH can be helpful to convert BLAST results: https://abs.cit.nih.gov/blast/
