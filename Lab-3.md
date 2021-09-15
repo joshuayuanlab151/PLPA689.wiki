@@ -88,7 +88,13 @@ head proteins.fasta
 grep -c '>' proteins.fasta
 ```
 
-We will BLAST these two proteins against Uniprot database. 
+**Important!** We don't run programs/software in the login node, we need to request to use computer nodes either through batch script or an interactive session. Here, for a short time usage, and not an intensive job, we can start an interactive session:
+```bash
+srun --nodes=1 --ntasks-per-node=1 --mem=2G --time=01:00:00 --pty bash -i
+```
+Here, we requested 1 CPU, with 2Gb of RAM and run for 1 hour using bash language. 
+
+Now, We will BLAST these two proteins against Uniprot database. 
 ```bash
 module load BLAST+
 blastp -query proteins.fasta -db /scratch/data/bio/uniprot_sprot/2021_02/uniprot_sprot.fasta -out ./blast.results.txt -evalue 1e-10
@@ -113,6 +119,9 @@ makeblastdb -in TAIR10_pep_20101214_updated -dbtype prot
 blastp -query proteins.fasta -db TAIR10_pep_20101214_updated -out ./blast.results.tsv -evalue 1e-1 -outfmt 6
 ```
 
-More BLAST command line options can be found: https://www.ncbi.nlm.nih.gov/books/NBK279684/
+More BLAST command-line options can be found: https://www.ncbi.nlm.nih.gov/books/NBK279684/
 
-### No assignments for this week!
+### Assignments (Due Sep 21, 11 pm)
+1. I will send each of you a fasta file with ~50 to ~150 protein sequences, please help me BLAST them against Uniprot database and Arabidopsis genome. Email me back you 'tsv' result tables. 
+2. Get your favorite protein sequence, BLAST it against the database of your choice. Convert your blast result to fasta, and make a copy to our shared folder in HPRC (which I will create soon).
+* Tip: a small online tool from NIH can be helpful to convert BLAST results: https://abs.cit.nih.gov/blast/
