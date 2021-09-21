@@ -45,4 +45,6 @@ All the Bioconductor packages should be installed in this way.
 
 ### Visualize the tree with ggtree
 
+[R phylogenetic tree visualization 'ggtree' tutorial](https://htmlpreview.github.io/?https://github.com/joshuayuanlab151/PLPA689/blob/main/Redox_/R-intro.html)
+
 ## No assignments for this week!
