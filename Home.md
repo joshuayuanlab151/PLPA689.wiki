@@ -15,6 +15,6 @@ Dr. Yu - Tuesdays 3 - 4 pm
 | Date | Slides | Wiki|
 |----------|-----------|--------------|
 |Sep 1, 2021 | [Week1, introduction and get ready with HPRC](https://docs.google.com/presentation/d/1Vrrx0cyog2FBg3C-c1I49TTi3cDv1wSP2jp1hGatbnQ/edit?usp=sharing)| [[Lab 1]]|
-|Sep 8, 2021 | [Introduction to R and Rstudio](https://docs.google.com/presentation/d/1rPybxb8RtQxlVFiw39hSpoFuxhfQ_bWaPgmjt8bHrBA/edit?usp=sharing) | [[Lab 2]] |
-|Sep 15, 2021 | Introduction to HPRC and run jobs |[[Lab 3]] |
-|week4| [MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
+|Sep 8, 2021 | [Week 2, Introduction to R and Rstudio](https://docs.google.com/presentation/d/1rPybxb8RtQxlVFiw39hSpoFuxhfQ_bWaPgmjt8bHrBA/edit?usp=sharing) | [[Lab 2]] |
+|Sep 15, 2021 | Week 3, Introduction to HPRC and run jobs |[[Lab 3]] |
+|Sep 22, 2021| [Week 4, MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
