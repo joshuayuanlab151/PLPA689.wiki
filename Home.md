@@ -18,7 +18,7 @@ Dr. Yu - Tuesdays 3 - 4 pm
 |Sep 8, 2021 | [Week 2, Introduction to R and Rstudio](https://docs.google.com/presentation/d/1rPybxb8RtQxlVFiw39hSpoFuxhfQ_bWaPgmjt8bHrBA/edit?usp=sharing) | [[Lab 2]] |
 |Sep 15, 2021 | Week 3, Introduction to HPRC and run jobs |[[Lab 3]] |
 |Sep 22, 2021| [Week 4, MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
-|Sep 29, 2021| Week 5, Batch job, ClustalW and SRAtoolkit | [[lab 5]]|
+|Sep 29, 2021| [Week 5, Batch job, phylogenetic tree and RNASeq intro](https://docs.google.com/presentation/d/18ITyvmnbFGCCtPEzvVmRFp2pZvkih3Mh_PC3B97mPAY/edit?usp=sharing) | [[lab 5]]|
 |Oct 6, 2021 | Week 6, RNASeq - mapping | [[lab 6]] |
 |Oct 13, 2021 | Week 7, RNASeq - gene count|[[lab 7]]| 
 |Oct 20, 2021 | Week 8, RNASeq - DESeq2 | [[lab 8]]|
