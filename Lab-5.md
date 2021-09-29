@@ -193,7 +193,19 @@ Check log file and output file.
 ## R introduction leftover
 Continue with this [R tutorial](https://htmlpreview.github.io/?https://github.com/joshuayuanlab151/PLPA689/blob/main/week2/R-intro.html#data-and-data-structures)
 
-### RNASeq data prep
+## RNASeq data prep
 1. Understand the experimental design.        
 2. Check if the species or closely related species has a published reference genome.         
 3. Decide what pipeline to use - read literature, use the most updated versions.
+
+## Assignment (Due Oct 6th 2021, 11 pm)
+1. Phylogenetic tree with 2,000 bootstrap replicates. You can follow the recommended steps below:
+* Find your favorite gene or protein, do a BLAST run against the database of your choice, save the top 50 hits into a fasta file (use the NCBI BLAST online version) - if you did this already for week3 assignment, you don't need to do it again, please use that result. 
+* Run ClustalW and build phylogenetic tree with 2,000 bootstrap, and plot it with ggtree. 
+* Please don't submit your plot by email, copy it into our HPRC shared folder `/scratch/group/biosynlab/PLPA689/week5`, and name your file as `firstname_lastname.tree.pdf`. 
+
+2. Start thinking about what you want to do for your final project. Feel free to talk to me if you need my help. Nothing need to submit for this assignment. Some questions for you to think about:
+* What's your research question?
+* What type of data you have, transcriptome or proteome or both? Is there public available data you can use?
+* For the organism/species you are interested in, does it have a reference genome? This is important because it determines what pipeline we should use.
+* Can you find some publications to see how other groups analyze the same type of data? 
