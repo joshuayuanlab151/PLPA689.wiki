@@ -12,13 +12,13 @@ Dr. Dai -
 Dr. Yu - Tuesdays 3 - 4 pm
 
 ### Schedule
-| Date | Slides | Wiki|
-|----------|-----------|--------------|
-|Sep 1, 2021 | [Week1, introduction and get ready with HPRC](https://docs.google.com/presentation/d/1Vrrx0cyog2FBg3C-c1I49TTi3cDv1wSP2jp1hGatbnQ/edit?usp=sharing)| [[Lab 1]]|
-|Sep 8, 2021 | [Week 2, Introduction to R and Rstudio](https://docs.google.com/presentation/d/1rPybxb8RtQxlVFiw39hSpoFuxhfQ_bWaPgmjt8bHrBA/edit?usp=sharing) | [[Lab 2]] |
-|Sep 15, 2021 | Week 3, Introduction to HPRC and run jobs |[[Lab 3]] |
-|Sep 22, 2021| [Week 4, MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
-|Sep 29, 2021| [Week 5, Batch job, phylogenetic tree and RNASeq intro](https://docs.google.com/presentation/d/18ITyvmnbFGCCtPEzvVmRFp2pZvkih3Mh_PC3B97mPAY/edit?usp=sharing) | [[Lab 5]]|
+| Date | lecture | Slides | Wiki|
+|----------| ------------|-----------|--------------|
+|Sep 1, 2021 |[Lecture 1](https://docs.google.com/presentation/d/1aNTbulbiDk-XUYQQTEfTTOaWPh8g91jo/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week1, introduction and get ready with HPRC](https://docs.google.com/presentation/d/1Vrrx0cyog2FBg3C-c1I49TTi3cDv1wSP2jp1hGatbnQ/edit?usp=sharing)| [[Lab 1]]|
+|Sep 8, 2021 |[Lecture 2](https://docs.google.com/presentation/d/1y0b1Gu0aAV7itIsT3PSjyj7ScbGV6jM6/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true) |[Week 2, Introduction to R and Rstudio](https://docs.google.com/presentation/d/1rPybxb8RtQxlVFiw39hSpoFuxhfQ_bWaPgmjt8bHrBA/edit?usp=sharing) | [[Lab 2]] |
+|Sep 15, 2021 |[Lecture 3](https://docs.google.com/presentation/d/1SY1BA-b9i_Qmi4arNZMmu2eMhOuQJsCK/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| Week 3, Introduction to HPRC and run jobs |[[Lab 3]] |
+|Sep 22, 2021| [Lecture 4](https://docs.google.com/presentation/d/1ie3Ds-LJTv5aaZgIdBBz93G-OfK8jjLR/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)|[Week 4, MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
+|Sep 29, 2021|[Lecture 4](https://docs.google.com/presentation/d/1ie3Ds-LJTv5aaZgIdBBz93G-OfK8jjLR/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 5, Batch job, phylogenetic tree and RNASeq intro](https://docs.google.com/presentation/d/18ITyvmnbFGCCtPEzvVmRFp2pZvkih3Mh_PC3B97mPAY/edit?usp=sharing) | [[Lab 5]]|
 |Oct 6, 2021 | Week 6, RNASeq - mapping | [[Lab 6]] |
 |Oct 13, 2021 | Week 7, RNASeq - gene count|[[Lab 7]]| 
 |Oct 20, 2021 | Week 8, RNASeq - DESeq2 | [[Lab 8]]|
