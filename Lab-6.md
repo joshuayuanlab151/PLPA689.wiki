@@ -52,7 +52,7 @@ ls RNAseq_example
 * Run fastQC to check the overall read quality
 Open an interactive batch session
 ```bash
-srun 
+srun --nodes=1 --ntasks-per-node=1 --mem=2G --time=01:00:00 --pty bash -i
 ```
 Run FastQC program
 ```bash
@@ -61,6 +61,9 @@ module spider fastq
 module load FastQC
 fastqc -o 1_fastQC raw_data/*
 ```
+It will output `.html` files for each read file. We can transfer it to local and read it. 
+
+[How to understand FasQC report](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html)
 
 ## Trim adapters
 We use [AdapterRemoval](https://github.com/MikkelSchubert/adapterremoval) program installed on Terra.
