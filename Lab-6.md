@@ -1,7 +1,8 @@
 Course materials are stored at the shared folder `/scratch/group/biosynlab/PLPA689/`. It includes:
 ```txt
-Ppersica - peach reference genome, including sequence and gene annotation
-Peach_RNASeq - raw RNASeq fastq files, full size
+Peach_RNASeq 
+    Ppersica - peach reference genome, including sequence and gene annotation
+    raw_data - raw fastq reads, full size
 RNAseq_example - subset data for class demo
 ```
 
@@ -50,17 +51,30 @@ cd $SCRATCH/projects
 ls RNAseq_example
 ```
 * Run fastQC to check the overall read quality
-Open an interactive batch session
-```bash
-srun --nodes=1 --ntasks-per-node=1 --mem=2G --time=01:00:00 --pty bash -i
-```
-Run FastQC program
 ```bash
 mkdir 1_fastQC
 module spider fastq
 module load FastQC
+# check help page to see how to run this program
+fastqc -h
+```
+Run FastQC program
+
+We will create a batch job, `fastqc.job`:
+```bash
+#!/bin/bash
+
+##NECESSARY JOB SPECIFICATIONS
+#SBATCH --job-name=fastqc       #Set the job name to "JobExample1"
+#SBATCH --time=01:00:00              #Set the wall clock limit to 1hr
+#SBATCH --ntasks=1                   #Request 1 task
+#SBATCH --mem=2G                  #Request 2G per node
+#SBATCH --output=Example1Out.%j      #Send stdout/err to "Example1Out.[jobID]"
+
+module load FastQC
 fastqc -o 1_fastQC raw_data/*
 ```
+
 It will output `.html` files for each read file. We can transfer it to local and read it. 
 
 [How to understand FasQC report](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html)
@@ -76,6 +90,43 @@ mkdir 2_trim
 ```
 
 Run AdapterRemoval:
+
+We will create a batch job, `trim.job`:
 ```bash
-AdapterRemoval --file1 raw_data/sample.R1.fq.gz --file2 raw_data/sample.R2.fq.gz --basename 1_trim/sample.trimmed
+#!/bin/bash
+
+##NECESSARY JOB SPECIFICATIONS
+#SBATCH --job-name=removeadapt       #Set the job name to "JobExample1"
+#SBATCH --time=01:00:00              #Set the wall clock limit to 1hr
+#SBATCH --ntasks=1                   #Request 1 task
+#SBATCH --mem=2G                  #Request 2G per node
+#SBATCH --output=Example1Out.%j      #Send stdout/err to "Example1Out.[jobID]"
+
+module load AdapterRemoval
+AdapterRemoval --file1 raw_data/sample.R1.fq.gz --file2 raw_data/sample.R2.fq.gz --basename 2_trim/sample.trimmed
 ```
+Output files:
+```txt
+sample.trimmed.discarded - low quality reads, are moved
+sample.trimmed.settings - parameters used to run the program
+sample.trimmed.pair1.truncated  - trimmed reads, pair1
+sample.trimmed.pair2.truncated - trimmed reads, pair2
+sample.trimmed.singleton.truncated - unmatch reads
+```
+
+## Assignment (Due next Tuesday 11 pm)
+We learned how to run FastQC and trimming on the small dataset. Now, everyone should be able to work on their own on the real world datasets. I have six samples, three replicates for each condition. You will need to cooperate with each other to take charge of one sample, and at the last session of this part, we will use your analyzed files for statistical analysis.
+
+Raw reads - `/scratch/group/biosynlab/PLPA689/Peach_RNASeq/raw_data`.             
+```txt
+Bin - T1-1
+Cooper - T1-2
+Cheng - T1-3
+Kainan - D3-1
+Xiaohan - D3-2
+Zhilin - D3-3
+```
+These are pair-end reads, so each sample has two files, you will need to do both of them. 
+
+Put your FastQC output in `/scratch/group/biosynlab/PLPA689/Peach_RNASeq/1_fastqc`.      
+Put your trimming output in `/scratch/group/biosynlab/PLPA689/Peach_RNASeq/2_trim`.
