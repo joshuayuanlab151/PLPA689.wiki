@@ -126,7 +126,7 @@ Kainan - D3-1
 Xiaohan - D3-2
 Zhilin - D3-3
 ```
-These are pair-end reads, so each sample has two files, you will need to do both of them. 
+These are pair-end reads, so each sample has two files, you will need to do both of them. Run FastQC and AdapterRemoval on your sample.
 
 Put your FastQC output in `/scratch/group/biosynlab/PLPA689/Peach_RNASeq/1_fastqc`.      
 Put your trimming output in `/scratch/group/biosynlab/PLPA689/Peach_RNASeq/2_trim`.
