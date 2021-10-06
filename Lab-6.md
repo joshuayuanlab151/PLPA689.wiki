@@ -113,6 +113,8 @@ sample.trimmed.pair1.truncated  - trimmed reads, pair1
 sample.trimmed.pair2.truncated - trimmed reads, pair2
 sample.trimmed.singleton.truncated - unmatch reads
 ```
+### In-class practise
+Run FastQC on the trimmed data. See if the quality stats get improved after trimming.
 
 ## Assignment (Due next Tuesday 11 pm)
 We learned how to run FastQC and trimming on the small dataset. Now, everyone should be able to work on their own on the real world datasets. I have six samples, three replicates for each condition. You will need to cooperate with each other to take charge of one sample, and at the last session of this part, we will use your analyzed files for statistical analysis.
