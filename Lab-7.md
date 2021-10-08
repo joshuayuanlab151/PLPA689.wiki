@@ -57,7 +57,7 @@ module load STAR/2.7.3a-GCC-8.3.0
 STAR --runThreadN 14 \
 --genomeDir genome/idx \
 --readFilesIn 2_trim/trimmed_sample.pair1.truncated 2_trim/trimmed_sample.pair2.truncated \
---outFileNamePrefix 3_mapping/sample \
+--outFileNamePrefix 3_mapping/sample. \
 --outSAMtype BAM SortedByCoordinate
 ```
 It needs big memory. If you get errors like `(core dump)`, it means the program is running out of memory, then we need to request a bigger mem value.  
@@ -78,7 +78,7 @@ We use HTSeq-count to quantify aligned reads at the gene level.
 #SBATCH --job-name=count       #Set the job name to "JobExample1"
 #SBATCH --time=01:30:00              #Set the wall clock limit to 1hr and 30min
 #SBATCH --ntasks=14                   #Request 1 task
-#SBATCH --mem=4G                  #Request 2560MB (2.5GB) per node
+#SBATCH --mem=4G                  #Request 4G per node
 #SBATCH --output=Example1Out.%j      #Send stdout/err to "Example1Out.[jobID]"
 
 module load HTSeq
@@ -88,8 +88,15 @@ htseq-count \
 --stranded=no \
 --type=gene \
 --idattr=ID \
-$sample \
+3_mapping/sample.Aligned.sortedByCoord.out.bam \
 genome/Ppersica_2.0_chr1.genes.gff3 \
 >& 4_count/sample.counts.txt \
 2> 4_count/sample.log
 ```
+
+## Assignment (Due next Wednesday)
+Go to the share folder `/scratch/group/biosynlab/PLPA689/Peach_RNASeq`. Whole peach genome `Ppersica/Ppersica_298_v2.0.fa`, gene annotation file `Ppersica/Ppersica_298_v2.1.gene_exons.gff3`. Create genome index files for the whole genome and map RNASeq reads on it.
+
+Run your assigned full-size samples over the whole peach genome for read mapping and HTSeq counting. Save your results in `/scratch/group/biosynlab/PLPA689/Peach_RNASeq`.    
+`3_mapping` - mapping results.      
+`4_count` - gene counts.     
