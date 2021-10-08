@@ -35,7 +35,7 @@ STAR --runThreadN 14 \
 `--runThreadN` specifies how many cores we want to use.    
 `--runMode` indicates we run the genome index.    
 `--genomeDir` output directory of the index files we want to store. The directory must be created.    
-`--genomeFastaFiles` the path of fasta file. It can take multiple files too, separate by space. 
+`--genomeFastaFiles` the path of fasta file. It can take multiple files too, separate by space.     
 `--sjdbGTFfile` the path of gff file. It can be in .gtf or .gff format.      
 `--sjdbGTFtagExonParentTranscript Parent` if using a gff format, need to provide this.    
 `--sjdbOverhang` should be read length - 1.      
@@ -55,10 +55,12 @@ We use the trimmed reads we generated last week.
 
 module load STAR/2.7.3a-GCC-8.3.0
 STAR --runThreadN 14 \
---runMode genomeGenerate \
---genomeDir idx \
---genomeFastaFiles Ppersica_v2.0_chr1.fa \
---sjdbGTFfile Ppersica_2.0_chr1.genes.gff \
---sjdbGTFtagExonParentTranscript Parent \
---sjdbOverhang 100
+--genomeDir genome/idx \
+--readFilesIn 2_trim/trimmed_sample.pair1.truncated 2_trim/trimmed_sample.pair2.truncated \
+--outFileNamePrefix 3_mapping/sample \
+--outSAMtype BAM SortedByCoordinate
 ```
+`--genomeDir` path to the folder stored genome index files.      
+`--readFilesIn` read files in fastq format. Compressed files add `--readFilesCommand zcat`.      
+`--outFileNamePrefix` folders to store output files needs to be created first. Output will be written in files with the given prefix.     
+`--outSAMtype` output format. By default in sam format, but we want to output in a bam format because it saves space. 
