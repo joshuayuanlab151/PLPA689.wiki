@@ -1,0 +1,64 @@
+## STAR aligner
+STAR is already installed on Terra, we first can check its versions:
+```bash
+module spider STAR
+# there are from 2.4.2a to 2.7.3a. We use the newest one
+module load STAR/2.7.3a-GCC-8.3.0
+```
+
+### Build genome index
+A folder to create genome index files should be created before hand. 
+```bash
+cd $SCRACTH/projects/RNAseq_example/genome
+mkdir idx
+```
+Generate genome index using the fasta file and the gff file in the folder, with a batch job.
+```bash
+#!/bin/bash
+
+##NECESSARY JOB SPECIFICATIONS
+#SBATCH --job-name=indexgenome       #Set the job name to "JobExample1"
+#SBATCH --time=01:30:00              #Set the wall clock limit to 1hr and 30min
+#SBATCH --ntasks=14                   #Request 1 task
+#SBATCH --mem=2G                  #Request 2560MB (2.5GB) per node
+#SBATCH --output=Example1Out.%j      #Send stdout/err to "Example1Out.[jobID]"
+
+module load STAR/2.7.3a-GCC-8.3.0
+STAR --runThreadN 14 \
+--runMode genomeGenerate \
+--genomeDir idx \
+--genomeFastaFiles Ppersica_v2.0_chr1.fa \
+--sjdbGTFfile Ppersica_2.0_chr1.genes.gff \
+--sjdbGTFtagExonParentTranscript Parent \
+--sjdbOverhang 100
+```
+`--runThreadN` specifies how many cores we want to use.    
+`--runMode` indicates we run the genome index.    
+`--genomeDir` output directory of the index files we want to store. The directory must be created.    
+`--genomeFastaFiles` the path of fasta file. It can take multiple files too, separate by space. 
+`--sjdbGTFfile` the path of gff file. It can be in .gtf or .gff format.      
+`--sjdbGTFtagExonParentTranscript Parent` if using a gff format, need to provide this.    
+`--sjdbOverhang` should be read length - 1.      
+Takes ~10 min.
+
+### Run STAR mapping
+We use the trimmed reads we generated last week. 
+```bash
+#!/bin/bash
+
+##NECESSARY JOB SPECIFICATIONS
+#SBATCH --job-name=mapping       #Set the job name to "JobExample1"
+#SBATCH --time=01:30:00              #Set the wall clock limit to 1hr and 30min
+#SBATCH --ntasks=14                   #Request 1 task
+#SBATCH --mem=2G                  #Request 2560MB (2.5GB) per node
+#SBATCH --output=Example1Out.%j      #Send stdout/err to "Example1Out.[jobID]"
+
+module load STAR/2.7.3a-GCC-8.3.0
+STAR --runThreadN 14 \
+--runMode genomeGenerate \
+--genomeDir idx \
+--genomeFastaFiles Ppersica_v2.0_chr1.fa \
+--sjdbGTFfile Ppersica_2.0_chr1.genes.gff \
+--sjdbGTFtagExonParentTranscript Parent \
+--sjdbOverhang 100
+```
