@@ -1,4 +1,6 @@
 ## STAR aligner
+[STAR 2.7.3a manual](http://gensoft.pasteur.fr/docs/STAR/2.7.3a/STARmanual.pdf)
+
 STAR is already installed on Terra, we first can check its versions:
 ```bash
 module spider STAR
@@ -70,6 +72,8 @@ It needs big memory. If you get errors like `(core dump)`, it means the program 
 It takes some time to run. For the full size fastq to map onto whole genome, it will take several hours, so remember to request more wall time when submitting your batch job.
 
 ## Gene Counting
+[HTSeq-count manual](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
+
 We use HTSeq-count to quantify aligned reads at the gene level.
 ```bash
 #!/bin/bash
