@@ -20,7 +20,7 @@ Dr. Yu - Tuesdays 3 - 4 pm
 |Sep 22, 2021| [Lecture 4](https://docs.google.com/presentation/d/1ie3Ds-LJTv5aaZgIdBBz93G-OfK8jjLR/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)|[Week 4, MSA and ggtree](https://docs.google.com/presentation/d/11dFsi47Z-jsVpVdly-mqM_LRXfvqpbtrbpOzrayqjJg/edit?usp=sharing) | [[Lab 4]]
 |Sep 29, 2021|[Lecture 4](https://docs.google.com/presentation/d/1ie3Ds-LJTv5aaZgIdBBz93G-OfK8jjLR/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true), [Lecture 5](https://docs.google.com/presentation/d/1DDMKIsAp2pVvrvfRlz4v-H286P_6r2Dn/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 5, Batch job, phylogenetic tree and RNASeq intro](https://docs.google.com/presentation/d/18ITyvmnbFGCCtPEzvVmRFp2pZvkih3Mh_PC3B97mPAY/edit?usp=sharing) | [[Lab 5]]|
 |Oct 6, 2021 | [Lecture 6](https://docs.google.com/presentation/d/1sS5tV4aZaIabRTl08BIleud9GlRdarU-/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 6, RNASeq - quality control](https://docs.google.com/presentation/d/166XNcIeF_tClv3Mk6MBMWCmj9SpBrahY30lsZCSkHUE/edit?usp=sharing) | [[Lab 6]] | 
-|Oct 13, 2021 |Lecture 7 | Week 7, RNASeq - mapping | [[Lab 7]] |
-|Oct 20, 2021 | Lecture XX| Week 8, RNASeq - gene count|[[Lab 8]]| 
-|Oct 27, 2021 | Lecture XX| Week 9, RNASeq - DESeq2 | [[Lab 9]]|
-|Nov 3, 2021 | Lecture XX| Week 10, Enrichment analysis | [[Lab 10]]|
+|Oct 13, 2021 |Lecture 7 | [Week 7, RNASeq - mapping and counting](https://docs.google.com/presentation/d/1c_6JPP8mJiwKtZPTIRSR4Yz6jYSGGFrZ5G6elhUjvTU/edit?usp=sharing) | [[Lab 7]] |
+|Oct 20, 2021 | Lecture 8| Week 8, RNASeq - DESeq2|[[Lab 8]]| 
+|Oct 27, 2021 | Lecture XX| Week 9, Enrichment analysis | [[Lab 9]]|
+|Nov 3, 2021 | Lecture XX| Week 10 | [[Lab 10]]|
