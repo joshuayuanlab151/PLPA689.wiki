@@ -77,14 +77,14 @@ Let's write a batch script to submit the search.
 
 ##NECESSARY JOB SPECIFICATIONS
 #SBATCH --job-name=Prolucid       #Set the job name to "JobExample1"
-#SBATCH --time=24:00:00              #Set the wall clock limit to 24 hrs
+#SBATCH --time=12:00:00              #Set the wall clock limit to 24 hrs
 #SBATCH --ntasks=20                   #Request 20 task
 #SBATCH --mem=2G                  #Request 2G per node
 #SBATCH --output=out.%j      #Send stdout/err to "out.[jobID]"
 
 module load Java # the compute nodes don't have java automatcially, need to set it up first.
 
-java -Xmx500M -jar $SCRATCH/software/prolucid13/ProLuCID1_3.jar \
+java -Xmx1024M -jar $SCRATCH/software/prolucid13/ProLuCID1_3.jar \
 $SCRATCH/projects/week11/example/ms2/ \
 ./search.xml \ 
 20 
