@@ -31,7 +31,7 @@ Two contaminant databases can be found from this site: http://www.matrixscience.
 One is from Max Planck with 250 sequences, and one is from global proteome machine with 116 sequences. Either one is good to use, we don't need to include them both.
 ```bash
 module load WebProxy # allow the compute node to connect to internet
-cd $SCRATCH/projects/week11
+cd $SCRATCH/projects/week11/example
 wget ftp://ftp.thegpm.org/fasta/cRAP/crap.fasta
 ```
 Add label to contaminant sequence headers
