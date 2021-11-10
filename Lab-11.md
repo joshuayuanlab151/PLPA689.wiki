@@ -59,7 +59,7 @@ This program examines the spectrum files to see how many spectra in there. We ca
 
 An example output for bad data
 ```bash
-$SCRATCH/software/crux-4.0.Linux.x86_64/bin/crux param-medic bad/* --overwrite T
+$SCRATCH/software/crux-4.1.Linux.x86_64/bin/crux param-medic bad/* --overwrite T
 ```
 ## Database search
 We already installed the software last week in the `software`. We will use it for the database search. Besides spectrum files and protein database, the program needs a file for parameters, which can be downloaded from http://fields.scripps.edu/published/ProLuCID/projects2015_03_23_12_78271/search.xml.
@@ -86,8 +86,8 @@ module load Java # the compute nodes don't have java automatcially, need to set 
 
 java -Xmx1024M -jar $SCRATCH/software/prolucid13/ProLuCID1_3.jar \
 $SCRATCH/projects/week11/example/ms2/ \
-./search.xml \ 
-20 
+./search.xml \
+20
 ```
 The output file `.sqt` are located on the folder we have the input ms2. We can move them all into a new folder
 ```bash
