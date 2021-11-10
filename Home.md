@@ -24,6 +24,6 @@ Dr. Yu - Tuesdays 3 - 4 pm
 |Oct 20, 2021 | [Lecture 8](https://docs.google.com/presentation/d/1lz4Ofx861KPvXb7o1-AIJ5v-oied5RsO/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 8, RNASeq - DESeq2](https://docs.google.com/presentation/d/1FAyQRVc-ap8l1tBSJypCFkzqnWkTeC_0LGuX2WUIfx8/edit?usp=sharing)|[[Lab 8]]| 
 |Oct 27, 2021 | [Lecture 9](https://docs.google.com/presentation/d/10kpUFlpJpi-CLSbrtpPOcNACbKavh6zP/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 9, Enrichment analysis](https://docs.google.com/presentation/d/1KDa3KiXRi5uokDCkZFZYer8BobyY0VPW/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true) | [[Lab 9]]|
 |Nov 3, 2021 | Lecture 10| Week 10, [Catch up session](https://docs.google.com/presentation/d/1nuiUcbEFh1URhF7YFooskd-C7GC37MNmuZxm-S9xMQw/edit?usp=sharing) | [[Lab 10]]|
-|Nov 10, 2021 | Lecture 11| [Week 11, Proteomics pipeline introduction](https://docs.google.com/presentation/d/1qvHHogkJNt2WxCGpL64ZGnnJrsIDDRdUjnSdOTgP_WQ/edit?usp=sharing) | [[Lab 11]]|
+|Nov 10, 2021 | [Lecture 11](https://docs.google.com/presentation/d/13Tixi8CLNsnC7bUjpWdyatb5sYAXMnZt/edit?usp=sharing&ouid=101863266695488153687&rtpof=true&sd=true)| [Week 11, Proteomics pipeline introduction](https://docs.google.com/presentation/d/1qvHHogkJNt2WxCGpL64ZGnnJrsIDDRdUjnSdOTgP_WQ/edit?usp=sharing) | [[Lab 11]]|
 |Nov 17, 2021 | Lecture 12| Week 12, Spectral count | [[Lab 12]]|
 |Nov 24, 2021 | Lecture 13| Week 13, Differential expression protein | [[Lab 13]]|
