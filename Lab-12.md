@@ -46,3 +46,8 @@ scp netID@terra.tamu.edu:/scratch/group/biosynlab/PLPA689/Proteomics/count ./
 ```
 
 MobaXterm users, go `/scratch/group/biosynlab/PLPA689/Proteomics/` this location and drag the count folder to your local computer.
+
+R script to merge the count tables into one:
+https://github.com/joshuayuanlab151/PLPA689/blob/main/week12/merge_count.R
+
+It outputs count data table 'merged_count.csv' and a data design table 'Data design.csv'. And you will need to complete the design in excel.
