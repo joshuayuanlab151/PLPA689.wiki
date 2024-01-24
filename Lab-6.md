@@ -79,6 +79,14 @@ It will output `.html` files for each read file. We can transfer it to local and
 
 [How to understand FasQC report](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html)
 
+When running multiple fastQC on different read files, we can combine the output by multiQC. 
+
+```bash
+module spider multiqc # find out if the server have the tool
+module load MultiQC/1.14-foss-2022b
+multiqc 1_fastQC
+```
+
 ## Trim adapters
 We use [AdapterRemoval](https://github.com/MikkelSchubert/adapterremoval) program installed on Terra.
 ```bash
